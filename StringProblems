@@ -27,7 +27,7 @@ public class Main
 /* 2. Convert List of Strings to Their Lengths
       Problem: Map each string in a list to its corresponding length. */
 
-	 final List<String> list = Arrays.asList("apple", "banana", "cherry");
+	 final List<String> list = Arrays.asList("mega", "virat", "cricket");
        
    final Map<Integer, List<String>> results =  list.stream()
        .collect(Collectors.groupingBy(str -> str.length()));
@@ -36,6 +36,18 @@ public class Main
 		for(final Map.Entry<Integer, List<String>> entry : results.entrySet()) {
 			System.out.println( entry.getKey() + ": " + entry.getValue());
 		}
+
+
+//-----------------------------------------------------------------------------------------------------
+
+/* Join Strings with a Comma
+Problem: Join all strings from a list into a single string separated by commas. */
+
+final List<String> list = Arrays.asList("java", "spring", "springBoot");
+final String joined = list.stream()
+    .collect(Collectors.joining(","));
+
+//-----------------------------------------------------------------------------------------------------
 
 
 }
